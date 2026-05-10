@@ -95,6 +95,20 @@ The dashboard (`app.py`) allows users to:
 - Visualize churn probability distribution
 - Try preset customer scenarios
 
+### Dashboard Screenshots
+
+**High Risk Prediction**
+
+![High risk churn prediction](assets/dashboard-high-risk.png)
+
+**Medium Risk Prediction**
+
+![Medium risk churn prediction](assets/dashboard-medium-risk.png)
+
+**Low Risk Prediction**
+
+![Low risk churn prediction](assets/dashboard-low-risk.png)
+
 ---
 
 ## How to Run
