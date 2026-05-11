@@ -85,13 +85,15 @@ See `Telecom_Churn_Model.ipynb` for:
 - Feature importance using SHAP
 - Exporting the production preprocessing + model pipeline as `churn_model.pkl`
 
+XGBoost was selected for the final production model because it gave the strongest overall results during model comparison. The final pipeline is built in `train_model.py`, where raw customer records are cleaned, numeric features are scaled, categorical features are one-hot encoded, class imbalance is handled through XGBoost class weighting, and the trained pipeline is saved as `churn_model.pkl`.
+
 ---
 
 ## Interactive Dashboard
 
 The dashboard (`app.py`) allows users to:
 - Input customer details (tenure, charges, contract, payment, etc.)
-- Get churn probability, risk level, and recommendations
+- Get churn probability, risk level, and profile-based retention recommendations
 - Visualize churn probability distribution
 - Try preset customer scenarios
 
